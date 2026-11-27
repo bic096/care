@@ -1,0 +1,92 @@
+[
+  {
+    "state": "Blue Nile",
+    "slug": "blue_nile",
+    "districts": "Al Kurmuk, Ar Rusayris, At Tadamon, Baw, Ed Damazine, Geisan, Wad Al Mahi"
+  },
+  {
+    "state": "Central Darfur",
+    "slug": "central_darfur",
+    "districts": "Azum, Bendasi, Gharb Jabal Marrah, Mukjar, Shamal Jabal Marrah, Um Dukhun, Wadi Salih, Wasat Jabal Marrah, Zalingi"
+  },
+  {
+    "state": "East Darfur",
+    "slug": "east_darfur",
+    "districts": "Abu Jabrah, Abu Karinka, Ad Du'ayn, Adila, Al Firdous, Assalaya, Bahr Al Arab, Shia'ria, Yassin"
+  },
+  {
+    "state": "Gedaref",
+    "slug": "gedaref",
+    "districts": "Al Butanah, Al Fao, Al Fashaga, Al Galabat Al Gharbyah, Al Mafaza, Al Qureisha, Ar Rahad, Basundah, Gala'a Al Nahal, Galabat Ash-Shargiah, Madeinat Al Gedaref, Wasat Al Gedaref"
+  },
+  {
+    "state": "Gezira",
+    "slug": "gezira",
+    "districts": "Al Hasahisa, Al Kamlin, Al Manaqil, Al Qurashi, Janub Al Jazirah, Medani Al Kubra, Sharg Al Jazirah, Um Algura"
+  },
+  {
+    "state": "Kassala",
+    "slug": "kassala",
+    "districts": "Halfa Aj Jadeedah, Madeinat Kassala, Reifi Aroma, Reifi Gharb Kassala, Reifi Hamashkureib, Reifi Kassala, Reifi Khashm Elgirba, Reifi Nahr Atbara, Reifi Shamal Ad Delta, Reifi Telkok, Reifi Wad Elhilaiw"
+  },
+  {
+    "state": "Khartoum",
+    "slug": "khartoum",
+    "districts": "Bahri, Jebel Awlia, Karrari, Khartoum, Sharg An Neel, Um Bada, Um Durman"
+  },
+  {
+    "state": "North Darfur",
+    "slug": "north_darfur",
+    "districts": "Al Fasher, Al Koma, Al Lait, Al Malha, As Serief, At Tawisha, At Tina, Dar As Salam, Kebkabiya, Kelemando, Kernoi, Kutum, Melit, Saraf Omra, Tawila, Um Baru, Um Kadadah"
+  },
+  {
+    "state": "North Kordofan",
+    "slug": "north_kordofan",
+    "districts": "Ar Rahad, Bara, Gebrat Al Sheikh, Gharb Bara, Sheikan, Soudari, Um Dam Haj Ahmed, Um Rawaba"
+  },
+  {
+    "state": "Northern",
+    "slug": "northern",
+    "districts": "Ad Dabbah, Al Burgaig, Al Golid, Delgo, Dongola, Halfa, Merwoe"
+  },
+  {
+    "state": "Red Sea",
+    "slug": "red_sea",
+    "districts": "Agig, Al Ganab, Dordieb, Hala'ib, Haya, Jubayt Elma'aadin, Port Sudan, Sawakin, Sinkat, Tawkar"
+  },
+  {
+    "state": "River Nile",
+    "slug": "river_nile",
+    "districts": "Abu Hamad, Ad Damar, Al Buhaira, Al Matama, Atbara, Barbar, Shendi"
+  },
+  {
+    "state": "Sennar",
+    "slug": "sennar",
+    "districts": "Abu Hujar, Ad Dali, Ad Dinder, As Suki, Sennar, Sharg Sennar, Sinja"
+  },
+  {
+    "state": "South Darfur",
+    "slug": "south_darfur",
+    "districts": "Al Radoum, Al Wihda, As Salam, As Sunta, Beliel, Buram, Damso, Ed Al Fursan, Gereida, Kas, Kateila, Kubum, Mershing, Nitega, Nyala Janoub, Nyala Shimal, Rehaid Albirdi, Sharg Aj Jabal, Shattaya, Tulus, Um Dafoug"
+  },
+  {
+    "state": "South Kordofan",
+    "slug": "south_kordofan",
+    "districts": "Abassiya, Abu Jubayhah, Abu Kershola, Al Buram, Al Leri, Al Quoz, Ar Rashad, Ar Reif Ash Shargi, At Tadamon, Delami, Dilling, Ghadeer, Habila, Heiban, Kadugli, Talawdi, Um Durein"
+  },
+  {
+    "state": "West Darfur",
+    "slug": "west_darfur",
+    "districts": "Ag Geneina, Beida, Foro Baranga, Habila, Jebel Moon, Kereneik, Kulbus, Sirba"
+  },
+  {
+    "state": "West Kordofan",
+    "slug": "west_kordofan",
+    "districts": "Abu Zabad, Abyei, Al Dibab, Al Idia, Al Khiwai, Al Meram, Al Nuhud, Al Sunut, As Salam, Babanoosa, Ghubaysh, Keilak, Lagawa, Wad Bandah"
+  },
+  {
+    "state": "White Nile",
+    "slug": "white_nile",
+    "districts": "Ad Douiem, Al Gitaina, Al Jabalian, Al Salam, Kosti, Rabak, Tandalti, Tendelti, Um Rimta"
+  }
+]
